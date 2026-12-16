@@ -2,6 +2,9 @@
 
 ---
 
+## Dec 16 2026 - v115, Kvantum export
+- Exports to Kvantum: flat controls drawn in the theme's colours.
+
 ## Dec 16 2026 - v114, theme gallery, import and export
 - Theme Gallery: previews of your themes and the desktop themes found on this computer; search, light / dark filter.
 - Import: KDE / Plasma, Kvantum, qt5ct / qt6ct, GTK 2 / 3 / 4, Oomox, Metacity / Marco, xfwm4, Emerald.
