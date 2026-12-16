@@ -2,6 +2,13 @@
 
 ---
 
+## Dec 16 2026 - v113, sync with IMG Factory 1.6
+- Demo Window button: every control, window part and display option on one page, any theme or your unsaved changes.
+- Helper files are found in this repo when a workshop does not have them (themes failed in ten workshops with "No module named apps.methods.app_fonts").
+- Panel effects use the theme's own colours and keep group titles; progress bars follow the theme; disabled controls are greyed and readable.
+- Menus and buttons share one colour; picking a theme no longer writes colours into it; splitters use their own colour.
+- ui_style.py added (Amiga Workbench look, bevels).
+
 ## Nov 02 2026 - Licence
 - LICENSE changed from GPL v3 to MIT, same as the other IMG Factory tools.
 
