@@ -533,5 +533,20 @@
     "splitter_show_grip": true,
     "panel_opacity": 100,
     "enable_animations": true
+  },
+  "plasma_style": {
+    "panel_color": "Window",
+    "panel_opacity": 0.35,
+    "translucent_opacity": 0.72,
+    "popup_opacity": 0.59,
+    "tooltip_opacity": 0.59,
+    "border_opacity": 0.17,
+    "radius": 8,
+    "panel_radius": 0,
+    "border": 1,
+    "shadow": 5,
+    "blur": true,
+    "contrast": true,
+    "adaptive": true
   }
 }
