@@ -2,6 +2,22 @@
 
 ---
 
+## Dec 18 2026 - v119, build numbers
+- Title bar build is App_release.App_file_version (23.119); it showed 23.69 since version 69. A test and sync_app_settings.sh check it matches the file's version.
+
+## Dec 18 2026 - v118, glass
+- Glass for see-through windows (Panels > Background): Frosted, Smudged, Water, Reeded, Pebbled, Rain, Gloss, Edge glow, with strength.
+- KWin asked to blur behind see-through windows (X11 / XWayland).
+- KWin blur and noise strength, and blur on / off, set from App Settings.
+- Turning see-through on with the window open works straight away (the window kept no alpha channel).
+
+## Dec 18 2026 - v117, Plasma Style
+- Plasma Style dialog: panels, popups and tooltips in the theme's colours; see-through, blur, background contrast, adaptive, corners, outline, shadow; preview over the wallpaper; take the look of any Plasma style; keep it with the theme; Use it now.
+- Export to Plasma uses the theme's panel settings (was colours only). Dark themes darken behind panels.
+
+## Dec 18 2026 - v116, Window Gadgets
+- Window Gadgets dialog: give any KDE window decoration other gadgets - built-in Plastik, Flat and Amiga, or gadgets from Aurorae and Emerald themes; fine tune sizes; import / export gadget sets; Use it now.
+
 ## Dec 16 2026 - v115, Kvantum export
 - Exports to Kvantum: flat controls drawn in the theme's colours.
 
